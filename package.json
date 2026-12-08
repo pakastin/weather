@@ -1,0 +1,18 @@
+{
+  "name": "weather",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite dev --base=./ --host",
+    "build": "vite build --base=./"
+  },
+  "devDependencies": {
+    "maplibre-gl": "^6.21.0",
+    "redom": "^4.3.0",
+    "vite": "^8.4.2"
+  }
+}

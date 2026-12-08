@@ -1,0 +1,13 @@
+.maplibregl-map {
+  flex: 1;
+  min-height: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.maplibregl-ctrl-bottom-right {
+  bottom: 6rem;
+}
